@@ -79,12 +79,12 @@
 <!-- ESTATÍSTICAS DO GITHUB -->
 <h2>📊 GitHub Activity</h2>
 <div align="center">
-    <a href="https://github.com/Maik-M?tab=repositories">
+    <a href="https://github.com/Miak-Mark?tab=repositories">
         <img height="155"
-             src="https://github-readme-stats.vercel.app/api?username=Maik-M&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true"
+             src="https://github-readme-stats.vercel.app/api?username=Miak-Mark&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true"
              alt="GitHub stats">
         <img height="155"
-             src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maik-M&amp;layout=compact&amp;langs_count=7&amp;theme=tokyonight&amp;hide_border=true"
+             src="https://github-readme-stats.vercel.app/api/top-langs/?username=Miak-Mark&amp;layout=compact&amp;langs_count=7&amp;theme=tokyonight&amp;hide_border=true"
              alt="Top repository languages">
     </a>
 </div>
@@ -92,7 +92,7 @@
 
 <!-- ANIMAÇÃO DA COBRINHA -->
 <div align="center">
-    <img src="https://github.com/Maik-M/Maik-M/blob/output/github-contribution-grid-snake.svg"
+    <img src="https://github.com/Miak-Mark/Miak-Mark/blob/output/github-contribution-grid-snake.svg"
          alt="GitHub contribution snake animation">
 </div>
 
